@@ -1,2 +1,3 @@
 "Legacy Platforms/DOS/DOS.bat" text eol=crlf
 "Legacy Platforms/Win16/WIN16.bat" text eol=crlf
+"Legacy Platforms/Win32/WIN32.bat" text eol=crlf
